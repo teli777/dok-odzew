@@ -2,15 +2,10 @@
 
 Polski · [English](README.en.md)
 
-Osobny panel do odpowiedzi pod własnymi wpisami na Facebooku i Instagramie. Wejście jest hasłem. Nie ma zrzutu tego panelu.
+Odpowiedzi pod postami przeniesiono do [studio.imbir.media](https://studio.imbir.media/). Tam też jest bot w Telegramie. Agent nazywa się Hermes.
 
-Komentarze w Studio publikacji to inna aplikacja. Połączenie z Instagramem jest tu osobne.
+W Studio komentarze przychodzą z Instagrama i Facebooka. Propozycja odpowiedzi zostaje na liście, dopóki jej nie zatwierdzisz. Filtr dzieli listę na rzeczy do zatwierdzenia, wysłane i pominięte.
 
-## Jak się z tego korzysta
+![Komentarze w Studio](images/komentarze.png)
 
-1. Zaloguj się.
-2. Pobierz komentarze.
-3. Wybierz jeden i napisz odpowiedź.
-4. Przeczytaj konto i tekst. Wysłanie publikuje odpowiedź na zewnątrz.
-
-Pusta lista nie znaczy, że komentarzy nie ma: część błędów pobierania jest pomijana. Gdy dostęp do serwisu wygaśnie, pobranie przestaje działać, dopóki nie odnowi się uprawnienia.
+Na tym zrzucie lista jest pusta, bo nie ma nowych komentarzy do zatwierdzenia.
